@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog Seven Segment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Seven Segment Display</h1>
+    <p>Common Anoda & Common Katoda</p>
+  </header>
+
+  <section>
+    <h2>Pengertian</h2>
+    <p>Seven segment display adalah komponen elektronika untuk menampilkan angka 0–9.</p>
+    <p><strong>Di Buat Oleh:</strong><br>A.Muh Alif Raihan<br></p>
+  </section>
+
+  <section>
+    <h2>Common Anoda</h2>
+    <p>Pada seven segment common anoda, semua kaki anoda dari setiap segmen LED disatukan dan dihubungkan ke sumber tegangan positif (VCC). Karena anoda sudah terhubung ke VCC, maka sebuah segmen akan menyala jika kaki katodanya diberi logika LOW (0) atau dihubungkan ke ground. Arus listrik mengalir dari VCC menuju LED lalu ke pin mikrokontroler yang bernilai LOW. Oleh karena itu, jenis common anoda menggunakan logika terbalik (active-low), di mana segmen menyala saat diberi logika 0 dan mati saat diberi logika 1.</p>
+    <button onclick="infoAnoda()">Info</button>
+    <p id="anoda"></p>
+  </section>
+  <section>
+    <h2>Common Katoda</h2>
+    <p>Pada seven segment common katoda, semua kaki katoda dari setiap segmen LED disatukan dan dihubungkan ke ground (GND). Karena katoda sudah terhubung ke GND, maka sebuah segmen akan menyala ketika kaki anodanya diberi logika HIGH (1) atau tegangan positif dari mikrokontroler. Arus listrik mengalir dari pin mikrokontroler menuju LED kemudian ke GND, sehingga segmen dapat menyala. Jenis common katoda menggunakan logika normal (active-high), di mana segmen menyala saat diberi logika 1 dan mati saat diberi logika 0, sehingga lebih mudah dipahami dan sering digunakan dalam rangkaian berbasis Arduino maupun pembelajaran dasar elektronika.</p>
+    <button onclick="infoKatoda()">Info</button>
+    <p id="katoda"></p>
+  </section>
+
+<section>
+  <h2>Video Pembelajaran</h2>
+  <p>
+    Tonton video pembelajaran Seven Segment Common Anoda & Katoda di YouTube:
+    <br>
+    <a href="https://youtu.be/EabDAKwdBtg?si=bqW6H_QPj1gcPpI3" target="_blank">
+      https://youtu.be/EabDAKwdBtg
+    </a>
+  </p>
+</section>
+
+  <script src="script.js"></script>
+</body>
+</html>
